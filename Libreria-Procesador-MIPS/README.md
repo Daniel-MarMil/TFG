@@ -67,7 +67,7 @@ Colección para la producción de un procesador MIPS funcional, esta versión es
 * *6-Verilog*
 
 ## Authors
-* [Daniel Martín Millet (Maleurno)](https://github.com/Daniel-MarMil)
+* [Daniel Martín Millet](https://github.com/Daniel-MarMil)
 
 
 ## License
