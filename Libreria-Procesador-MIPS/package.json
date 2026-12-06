@@ -5,14 +5,14 @@
   "keywords": "template",
   "license": "GPL-3.0",
   "authors": [{
-    "name": "Daniel Martín Millet (Maleurno)",
-    "email": "danielmartinmillet@gmail.com",
-    "url": "https://github.com/DanielMarMil"
+    "name": "Daniel Martín Millet",
+    "email": "d.marmil@proton.me",
+    "url": "https://github.com/Daniel-MarMil"
   }],
   "contributors": [],
   "repository": {
     "type": "git",
     "branch": "master",
-    "url": "https://github.com/DanielMarMil/TFG"
+    "url": "https://github.com/Daniel-MarMil/TFG"
   }
 }
